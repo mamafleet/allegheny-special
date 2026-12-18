@@ -11,7 +11,7 @@ video stays in place behind everything.
   `object-fit: cover`, so it never scrolls away
 - `script.js` — the sound on/off toggle (browsers require autoplay video to
   start muted, so visitors tap the big Sound button to unmute)
-- `assets/background.mp4` — the background video (478×850 portrait, ~50s, loops)
+- `background.mp4` — the background video (478×850 portrait, ~50s, loops)
 
 ## To view it
 
@@ -21,6 +21,6 @@ the Pages URL.
 
 ## Editing
 
-- Swap the video: replace `assets/background.mp4` (keep the same filename).
+- Swap the video: replace `background.mp4` (keep the same filename).
 - Add a show: copy the example in the Shows section of `index.html`.
 - Add your contact info: edit the Contact section of `index.html`.
