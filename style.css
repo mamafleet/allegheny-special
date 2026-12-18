@@ -64,17 +64,18 @@ main { position: relative; z-index: 1; }
 }
 .card {
   width: 100%;
-  max-width: 480px;
-  background: transparent; /* no rectangle behind the text */
-  border: none;
-  border-radius: 0;
-  padding: 0;
-  backdrop-filter: none;
+  width: 64%; /* box stays on the left — clear of the hat of the player on the right */
+  max-width: 320px;
+  background: rgba(10,10,14,.55); /* the box */
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 14px;
+  padding: 14px;
+  backdrop-filter: blur(3px);
   text-align: left;
   /* text floats directly on the video: no shadow, no outline */
 }
 .card.hero { background: transparent; }
-.card p { font-size: 16px; margin-bottom: 8px; }
+.card p { font-size: 15px; margin-bottom: 8px; }
 .card p:last-child { margin-bottom: 0; }
 .kicker {
   letter-spacing: .22em;
