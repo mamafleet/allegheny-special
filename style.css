@@ -146,6 +146,16 @@ h2 { font-size: 23px; margin-bottom: 8px; font-weight: 500; }
   touch-action: manipulation;
 }
 .cta + .cta { margin-left: 6px; }
+.btn-arrow {
+  font-weight: 900;
+  font-size: 15px;
+  margin-left: 3px;
+  -webkit-text-stroke: 0.7px currentColor; /* actually thickens the arrow glyph */
+}
+#scroll-arrow span {
+  font-weight: 900;
+  -webkit-text-stroke: 1px currentColor; /* same treatment for the scroll arrow */
+}
 .show { padding: 10px 0; border-top: 1px solid rgba(255,255,255,.2); font-size: 16px; }
 
 /* --- Scroll arrow: centered at the bottom, still --- */
