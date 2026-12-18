@@ -157,6 +157,7 @@ h2 { font-size: 23px; margin-bottom: 8px; font-weight: 500; }
   -webkit-text-stroke: 1px currentColor; /* same treatment for the scroll arrow */
 }
 .ig-link { color: #fff; font-weight: 700; }
+.contact-email { font-size: 13px; word-break: break-all; opacity: .9; }
 .show { padding: 10px 0; border-top: 1px solid rgba(255,255,255,.2); font-size: 16px; }
 
 /* --- Scroll arrow: centered at the bottom, still --- */
