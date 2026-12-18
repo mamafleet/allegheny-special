@@ -38,29 +38,48 @@ body {
   pointer-events: none;
 }
 
-/* --- Sound toggle: circular, same size/style as the scroll arrow,
-   centered in the space between the arrow and the right edge --- */
+/* --- Sound toggle: words above a circular icon button.
+   The circle sits exactly where it did — centered between the arrow
+   and the right edge — and the words float above it, so the extra
+   text can't push the layout around. --- */
 #sound-toggle {
   position: fixed;
-  right: calc(25vw - 39px); /* balances the button between arrow and right edge */
+  right: calc(25vw - 68px); /* centers the 110px-wide button on the old circle's spot */
   bottom: calc(14px + env(safe-area-inset-bottom));
   z-index: 20;
+  width: 110px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-family: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.sound-text {
+  font-size: 13px;
+  line-height: 1.3;
+  text-align: center;
+  text-shadow: 0 1px 5px rgba(0,0,0,.95), 0 0 2px rgba(0,0,0,.95);
+}
+.sound-icon {
   width: 52px;
   height: 52px;
   border-radius: 50%;
   border: 2px solid rgba(255,255,255,.85);
   background: rgba(0,0,0,.45);
-  color: #fff;
-  font-family: inherit;
-  cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
+  font-size: 22px;
+  line-height: 1;
 }
-#sound-toggle:active { transform: scale(.97); }
-.sound-icon { font-size: 22px; line-height: 1; }
+#sound-toggle:active .sound-icon { transform: scale(.97); }
 
 /* --- Scrolling pages over the fixed background --- */
 main { position: relative; z-index: 1; }
