@@ -58,19 +58,19 @@ main { position: relative; z-index: 1; }
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: space-between; /* one card up top, one down low — band framed in the middle */
-  padding: 20px 16px 96px; /* bottom space clears the nav */
+  align-items: flex-start; /* not centered: block sits at the top-left */
+  justify-content: flex-start;
+  padding: 28px 20px 96px; /* bottom space clears the nav */
 }
 .card {
   width: 100%;
   max-width: 480px;
-  background: transparent; /* 0% tint: fully see-through */
+  background: transparent; /* no rectangle behind the text */
   border: none;
   border-radius: 0;
-  padding: 16px 16px;
+  padding: 0;
   backdrop-filter: none;
-  text-align: center;
+  text-align: left;
   /* text floats directly on the video: no shadow, no outline */
 }
 .card.hero { background: transparent; }
