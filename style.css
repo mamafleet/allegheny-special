@@ -131,15 +131,17 @@ h2 { font-size: 23px; margin-bottom: 8px; font-weight: 500; }
 .cta {
   display: inline-block;
   margin-top: 8px;
-  padding: 11px 20px;
-  min-height: 46px;
+  padding: 8px 12px;
+  min-height: 40px;
   border-radius: 999px;
   background: #f3e9d2;
   color: #1a1a1a;
   text-decoration: none;
-  font-size: 16px;
+  font-size: 13px;
+  white-space: nowrap; /* small enough that two buttons share one line in the box */
   touch-action: manipulation;
 }
+.cta + .cta { margin-left: 6px; }
 .show { padding: 10px 0; border-top: 1px solid rgba(255,255,255,.2); font-size: 16px; }
 
 /* --- Scroll arrow: centered at the bottom, still --- */
