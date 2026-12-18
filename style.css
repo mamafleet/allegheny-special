@@ -99,8 +99,8 @@ main { position: relative; z-index: 1; }
 
 /* --- The box: top-left, narrow enough to clear the hat of the player on the right --- */
 .card {
-  width: 64vw;
-  max-width: 300px;
+  width: 72vw;
+  max-width: 340px;
   background: rgba(10,10,14,.55);
   border: 1px solid rgba(255,255,255,.22);
   border-radius: 14px;
