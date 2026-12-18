@@ -31,3 +31,28 @@
 
   render();
 })();
+
+// Scroll arrow: scrolls one screen down; on the last page it flips
+// to an up arrow and takes you back to the top.
+(function () {
+  var arrow = document.getElementById('scroll-arrow');
+  if (!arrow) return;
+
+  function atEnd() {
+    return window.innerHeight + window.scrollY >= document.body.scrollHeight - window.innerHeight * 0.5;
+  }
+  function render() {
+    var end = atEnd();
+    arrow.classList.toggle('at-end', end);
+    arrow.setAttribute('aria-label', end ? 'Back to top' : 'Scroll down');
+  }
+  arrow.addEventListener('click', function () {
+    if (atEnd()) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      window.scrollBy({ top: window.innerHeight, behavior: 'smooth' });
+    }
+  });
+  window.addEventListener('scroll', render, { passive: true });
+  render();
+})();
