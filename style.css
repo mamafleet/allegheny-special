@@ -65,7 +65,10 @@ body {
   font-size: 13px;
   line-height: 1.3;
   text-align: center;
-  text-shadow: 0 1px 5px rgba(0,0,0,.95), 0 0 2px rgba(0,0,0,.95);
+  background: rgba(10,10,14,.55); /* rectangular box holding the words */
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 8px;
+  padding: 6px 10px;
 }
 .sound-icon {
   width: 52px;
