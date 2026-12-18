@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Allegheny Special — Pittsburgh Bluegrass</title>
+<meta name="description" content="Allegheny Special — traditional Pittsburgh bluegrass, in the spirit of Flatt & Scruggs.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Fixed video background: stays put while you scroll -->
+<video id="bg-video" autoplay muted loop playsinline preload="auto" poster="">
+  <source src="assets/background.mp4" type="video/mp4">
+</video>
+<div class="bg-overlay" aria-hidden="true"></div>
+
+<!-- Sound toggle: big, thumb-friendly, always reachable -->
+<button id="sound-toggle" type="button" aria-pressed="false" aria-label="Turn sound on">
+  <span class="sound-icon" aria-hidden="true">🔇</span>
+  <span class="sound-label">Sound Off</span>
+</button>
+
+<main>
+  <section class="page" id="home">
+    <div class="card hero">
+      <p class="kicker">Pittsburgh, PA</p>
+      <h1>Allegheny Special</h1>
+      <p class="tagline">Traditional bluegrass, played live and close to home.</p>
+      <a class="cta" href="#shows">See us live ↓</a>
+    </div>
+  </section>
+
+  <section class="page" id="about">
+    <div class="card">
+      <h2>About the Band</h2>
+      <p>Allegheny Special plays traditional bluegrass in the spirit of Flatt &amp; Scruggs — banjo, guitar, tight harmonies, and songs that have been carried from porch to porch for generations.</p>
+      <p>We play bars, community rooms, senior communities, and anywhere folks gather to listen.</p>
+      <!-- Edit this section with your own band bio -->
+    </div>
+  </section>
+
+  <section class="page" id="music">
+    <div class="card">
+      <h2>Our Sound</h2>
+      <p>That video behind this page? That's us — recorded live, no studio tricks. Turn the sound on with the button in the corner and stay a while.</p>
+      <p>Scroll on for where to catch us next.</p>
+    </div>
+  </section>
+
+  <section class="page" id="shows">
+    <div class="card">
+      <h2>Shows</h2>
+      <p>Upcoming dates coming soon.</p>
+      <!-- Add shows like this:
+      <div class="show">
+        <strong>Fri, Jan 9</strong> — Venue Name, Town
+      </div>
+      -->
+      <p>Want us at your venue or event? Get in touch below.</p>
+    </div>
+  </section>
+
+  <section class="page" id="contact">
+    <div class="card">
+      <h2>Book Us / Say Hello</h2>
+      <p>For bookings and questions, reach out — we'd love to hear from you.</p>
+      <!-- Replace with your real contact link/email -->
+      <a class="cta" href="#home">Back to top ↑</a>
+    </div>
+  </section>
+</main>
+
+<!-- Bottom nav: phone-first, thumb reach -->
+<nav class="bottom-nav" aria-label="Main">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#music">Music</a>
+  <a href="#shows">Shows</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
