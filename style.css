@@ -23,7 +23,7 @@ body {
 .bg-overlay {
   position: fixed;
   inset: 0;
-  background: linear-gradient(rgba(0,0,0,.10), rgba(0,0,0,.28));
+  background: none; /* no tint over the video */
   z-index: -1;
   pointer-events: none;
 }
@@ -66,12 +66,12 @@ main { position: relative; z-index: 1; }
   width: 100%;
   max-width: 480px;
   background: transparent; /* 0% tint: fully see-through */
-  border: 1px solid rgba(255,255,255,.25);
-  border-radius: 16px;
+  border: none;
+  border-radius: 0;
   padding: 16px 16px;
   backdrop-filter: none;
   text-align: center;
-  text-shadow: 0 1px 6px rgba(0,0,0,.9), 0 0 2px rgba(0,0,0,.9);
+  /* text floats directly on the video: no shadow, no outline */
 }
 .card.hero { background: transparent; }
 .card p { font-size: 16px; margin-bottom: 8px; }
